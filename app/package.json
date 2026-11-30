@@ -13,7 +13,7 @@
         "angular": "npm:@brickhouse-tech/angular-lts@^1.10.2",
         "ffbinaries-plus": "^1.2.4",
         "fix-path": "^5.0.0",
-        "jquery": "^4.0.0",
+        "jquery": "^4.1.0",
         "lowdb": "^7.0.1",
         "which": "^7.0.0"
     },

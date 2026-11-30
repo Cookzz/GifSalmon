@@ -13,8 +13,8 @@
   "author": "brian@ndmweb.com (@dudewheresmycode)",
   "license": "MIT",
   "devDependencies": {
-    "@electron/packager": "^20.3.0",
-    "electron": "^45.3.3",
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.5.0",
     "electron-builder": "26.18.0"
   }
 }
