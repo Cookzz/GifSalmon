@@ -108,6 +108,16 @@ app.whenReady().then(() => {
     }
   }
 
+  /* Set security policy based on electron's official documentation */
+  session.defaultSession.webRequest.onHeadersReceived((details, callback) => {
+    callback({
+      responseHeaders: {
+        ...details.responseHeaders,
+        'Content-Security-Policy': ["script-src 'self'"]
+      }
+    })
+  })
+
   db = new LowSync(new JSONFile(settingsPath), defaultData);
   db.write();
 
